@@ -1,4 +1,4 @@
-![Screenshot](./2026-12-11 23_12_21-6568706-uhd_4096_2160_25fps_trim_01.mp4 — Shortformatic.png)
+![Screenshot](./screenshot.png)
 
 # Shortformatic
 
