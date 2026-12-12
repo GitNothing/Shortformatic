@@ -1,0 +1,2 @@
+Unmodified license texts from Qt qtbase v6.10.2 LICENSES directory.
+https://github.com/qt/qtbase/tree/v6.10.2/LICENSES
